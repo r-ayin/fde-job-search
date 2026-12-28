@@ -1,0 +1,9 @@
+{
+  "_comment": "企业官网 ATS 招聘池配置模板（完全参数化，按需增删全国任意行业企业；抓取时按 profile.json 的目标城市和岗位关键词过滤）。",
+  "mokahr": [
+    {"company": "示例科技A", "org": "demo-org-a", "site_id": "100001", "site_type": "social"}
+  ],
+  "beisen": [
+    {"company": "示例企业B", "org": "demo-org-b", "category": "1"}
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "name": "示例求职者",
+  "target_cities": ["全国"],
+  "allow_remote": true,
+  "target_roles": ["产品经理", "后端工程师", "AI应用工程师"],
+  "role_synonyms": ["解决方案架构师", "项目经理", "数据分析师"],
+  "industries": ["互联网", "新能源", "智能制造", "医疗健康", "企业服务"],
+  "skills": ["Python", "SQL", "需求分析", "项目管理", "Agent", "跨部门协作"],
+  "avoid_keywords": ["电销", "驻场外包"],
+  "exclude_title_keywords": ["电话销售", "地推专员", "行政文员"],
+  "exclude_companies": [],
+  "salary_min_k": 12,
+  "salary_target_k": 20,
+  "years_experience": 3,
+  "education": "本科",
+  "highlights": [
+    "具备3年跨部门项目落地经验，主导完成多个核心业务系统从0到1上线与持续迭代。",
+    "熟悉数据分析与工程化协作，能够快速拆解复杂业务需求并推动按期高质量交付。"
+  ],
+  "resume_summary": "请在 workspace/profile.json 中替换为你自己的真实背景、目标行业、城市与经历亮点。",
+  "resume_url": "",
+  "willing_to_travel": true,
+  "outreach_tone": "真诚专业、紧扣岗位核心诉求、避免模板化",
+  "outreach_disclosure": ""
+}

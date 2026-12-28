@@ -1,0 +1,46 @@
+[
+  {
+    "uid": "sample:cd:1",
+    "source": "sample",
+    "company": "星川智能",
+    "title": "AI 应用工程师（ReAct Agent 方向）",
+    "salary": "25-35K",
+    "locations": ["成都市·高新区"],
+    "experience": "1-3年",
+    "tags": ["Python", "Agent", "RAG"],
+    "jd": "负责企业级 Python Agent 与 ReAct 推理框架落地、知识库检索优化与业务对接。不要求 Java 开发经验，无需前端 React 开发。"
+  },
+  {
+    "uid": "sample:sh:2",
+    "source": "sample",
+    "company": "康宁生物医药",
+    "title": "临床研究项目经理（CPM）",
+    "salary": "30-45万/年",
+    "locations": ["上海市·浦东新区"],
+    "experience": "3-5年",
+    "tags": ["临床试验", "GCP", "项目管理"],
+    "jd": "负责创新药 II/III 期临床试验全国多中心进度管理、CRO 协调、预算与质量风险控制。"
+  },
+  {
+    "uid": "sample:sz:3",
+    "source": "sample",
+    "company": "极光新能源",
+    "title": "供应链计划与数字化产品经理",
+    "salary": "18-28K·14薪",
+    "locations": ["深圳市·南山区"],
+    "experience": "3-5年",
+    "tags": ["供应链", "ERP", "产品经理", "SQL"],
+    "jd": "负责新能源制造基地排产与库存数字化产品设计，熟练使用 SQL 做数据分析，推动跨部门流程优化。"
+  },
+  {
+    "uid": "sample:remote:4",
+    "source": "sample",
+    "company": "云帆数据科技",
+    "title": "高级商业数据分析师（支持远程）",
+    "salary": "20-30K",
+    "locations": ["北京市", "远程"],
+    "experience": "3-5年",
+    "tags": ["SQL", "Python", "商业分析"],
+    "jd": "支持全国远程办公，负责增长指标体系搭建、A/B 实验分析与业务决策支持。"
+  }
+]
